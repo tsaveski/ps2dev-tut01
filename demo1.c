@@ -28,7 +28,8 @@ uint32 i;
     g2_set_fill_color(0, 0, 0);
     g2_fill_rect(0, 0, g2_get_max_x(), g2_get_max_y());
 
-    for(i=0; i<0xFFF; i++) {
+    for(i=0; i<0xFFF; i++) 
+    {
         g2_set_color(
             (uint8)(crap_rand()*255), 
             (uint8)(crap_rand()*255), 
@@ -48,7 +49,8 @@ uint32 i;
     g2_set_fill_color(0, 0, 0);
     g2_fill_rect(0, 0, g2_get_max_x(), g2_get_max_y());
 
-    for(i=0; i<0xFFF; i++) {
+    for(i=0; i<0xFFF; i++) 
+    {
         g2_set_color(
             (uint8)(crap_rand()*255), 
             (uint8)(crap_rand()*255), 
@@ -70,7 +72,8 @@ uint32 i;
     g2_set_fill_color(0, 0, 0);
     g2_fill_rect(0, 0, g2_get_max_x(), g2_get_max_y());
 
-    for(i=0; i<0xFFF; i++) {
+    for(i=0; i<0xFFF; i++) 
+    {
         g2_set_color(
             (uint8)(crap_rand()*255), 
             (uint8)(crap_rand()*255), 
@@ -91,7 +94,8 @@ uint32 i;
     g2_set_fill_color(0, 0, 0);
     g2_fill_rect(0, 0, g2_get_max_x(), g2_get_max_y());
 
-    for(i=0; i<0xFFF; i++) {
+    for(i=0; i<0xFFF; i++) 
+    {
         g2_set_fill_color(
             (uint8)(crap_rand()*255), 
             (uint8)(crap_rand()*255), 
@@ -117,7 +121,8 @@ int main(int argc, char **argv)
     g2_set_fill_color(0, 0, 0);
     g2_fill_rect(0, 0, g2_get_max_x(), g2_get_max_y());
 
-    while(1) {
+    while(1) 
+    {
         pixel_demo();
         line_demo();
         rect_demo();
