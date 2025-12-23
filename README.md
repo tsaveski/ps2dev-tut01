@@ -1,4 +1,4 @@
 # ps2dev-tut01
-**Dreamtime's Playstation 2 Programming Tutorial 01**
+**Dreamtime's Playstation 2 Development Tutorial 01**
 
-http://ps2dev.substack.com/p/ps2dev-tut01
+http://saveski.substack.com/p/ps2dev-tut01
